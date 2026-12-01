@@ -2,7 +2,7 @@
 
 Canvas shell: Common Course 100197 (unpublished). 3 credits, semester (spring), 8 modules of about two weeks each.
 
-Status: all eight modules drafted in `modules/` (approved map; case analysis only, no discussions; exams as Canvas quizzes). Not yet built in Canvas.
+Status: all eight modules drafted in `modules/` (approved map; case analysis only, no discussions; exams as Canvas quizzes). Built unpublished in course 100197 on 2026-12-01 with `python3 build_course.py 100197 data130/modules --groups data130/groups.json` and verified by reading back.
 
 Textbook: Kirsten Martin, *Ethics of Data and Analytics: Concepts and Cases* (Routledge/Auerbach, 2022).
 This replaces Kalyvas and Overly, *Big Data: A Business and Legal Guide* (CRC, 2015), which is the book in the official outline.
