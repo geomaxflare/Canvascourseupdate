@@ -13,7 +13,7 @@ environment variable; never print it or commit it.
 | DATA 110 Fa26 W101 (online section) | 96498 | Graded Case Studies in Ethics and Data Governance Scorecard |
 | DATA 205 Managing Data for Analytics, Fa26 W600 (unpublished shell) | 96045 | Six modules built from Markdown in `data205/`; Module 1 rewritten at college level as a pilot, Modules 2-6 still at the earlier level |
 | DATA 205 Fa26 W100 (live) | 96042 | Reference for the DesignPLUS module overview design |
-| DATA 130 Ethical and Legal Framework of Big Data, Common Course (unpublished shell) | 100197 | New textbook: Kirsten Martin, *Ethics of Data and Analytics: Concepts and Cases* (Routledge/Auerbach, 2022). Eight modules built unpublished from `data130/modules/` (case analysis per module, four-part research project, Canvas midterm and final quizzes); grade weights 25/25/25/25 in `data130/groups.json` |
+| DATA 130 Ethical and Legal Framework of Big Data, Common Course (unpublished shell) | 100197 | Start Here module (built unpublished from `data130/start-here/`, pages copied from 96042) plus eight content modules. New textbook: Kirsten Martin, *Ethics of Data and Analytics: Concepts and Cases* (Routledge/Auerbach, 2022). Eight modules built unpublished from `data130/modules/` (case analysis per module, four-part research project, Canvas midterm and final quizzes); grade weights 25/25/25/25 in `data130/groups.json` |
 
 ## Tools
 
