@@ -1,0 +1,83 @@
+{
+  "module": "Start Here",
+  "source_course": 96042,
+  "replace_text": [
+    [
+      "DATA 205",
+      "DATA 130"
+    ],
+    [
+      "/courses/78424/external_tools/7827",
+      "/courses/100197/external_tools/7827"
+    ]
+  ],
+  "items": [
+    {
+      "copy": "meet-your-instructor",
+      "title": "Meet Your Instructor",
+      "edits": [
+        [
+          "Hello, and welcome to DATA 130 My name is George Taylor, you can",
+          "Hello, and welcome to DATA 130! My name is George Taylor. You can"
+        ],
+        [
+          "available to answer questions via teams.",
+          "available to answer questions via Teams."
+        ],
+        [
+          "grade assignments and provide feedback as soon the due date as passed.",
+          "grade assignments and provide feedback as soon as the due date has passed."
+        ]
+      ]
+    },
+    {
+      "copy": "course-overview-2-3",
+      "title": "Course Overview",
+      "insert_before": "For detailed course policies and the Course Schedule",
+      "insert_md": "about-this-course.md",
+      "edits": [
+        [
+          "Communication is mostly through teams.",
+          "Communication is mostly through Teams."
+        ]
+      ]
+    },
+    {
+      "page": "01-textbook.md"
+    },
+    {
+      "copy": "canvas-and-course-technology-support-2",
+      "title": "Canvas and Course Technology Support"
+    },
+    {
+      "copy": "accessibility-and-privacy-policies-2",
+      "title": "Accessibility and Privacy Policies"
+    },
+    {
+      "copy": "student-support-and-resources-2",
+      "title": "Student Support and Resources"
+    },
+    {
+      "subheader": "Attendance Requirement"
+    },
+    {
+      "copy": "course-attendance-policy",
+      "title": "Course Attendance Policy",
+      "edits": [
+        [
+          "Use the teams chat at least once a week.&nbsp; It lets me know that you are still participating in the course.",
+          "During the first week, post your introduction in the <strong>Introductions</strong> discussion and complete the <strong>Course Orientation Quiz</strong>. These count as attending the class. After that, use the Teams chat at least once a week. It lets me know that you are still participating in the course. Logging in to Canvas by itself does not count as attending an online class."
+        ]
+      ]
+    },
+    {
+      "subheader": "Start with These Tasks"
+    },
+    {
+      "discussion": "introductions.md"
+    },
+    {
+      "quiz": "orientation-quiz.md"
+    }
+  ]
+}

@@ -12,7 +12,7 @@ Usage:
   <assignment and quiz files named in module.json>
 
 Quiz files: "# Quiz title", "## Settings" bullets (points_per_question, time_limit_minutes,
-allowed_attempts, shuffle_answers, group), "## Instructions", and "## Questions" with one
+allowed_attempts (-1 = unlimited), shuffle_answers, group, quiz_type), "## Instructions", and "## Questions" with one
 "### <type> [points]" block per question: the question text, then "- [x]" / "- [ ]" answers.
 Types: multiple_choice, multiple_answers, true_false, essay.
 
@@ -94,10 +94,12 @@ def upsert_quiz(course, text, gid):
     title, settings, instructions, questions = parse_quiz(text)
     found = [q for q in get_all(f"/courses/{course}/quizzes?per_page=100&search_term={urllib.parse.quote(title)}")
              if q["title"] == title]
-    data = {"quiz[title]": title, "quiz[description]": md_to_html(instructions), "quiz[quiz_type]": "assignment",
-            "quiz[assignment_group_id]": gid, "quiz[time_limit]": settings.get("time_limit_minutes", ""),
+    data = {"quiz[title]": title, "quiz[description]": md_to_html(instructions),
+            "quiz[quiz_type]": settings.get("quiz_type", "assignment"), "quiz[time_limit]": settings.get("time_limit_minutes", ""),
             "quiz[allowed_attempts]": settings.get("allowed_attempts", 1),
             "quiz[shuffle_answers]": settings.get("shuffle_answers", "true"), "quiz[published]": "false"}
+    if gid is not None:  # practice quizzes are ungraded and have no assignment group
+        data["quiz[assignment_group_id]"] = gid
     if found:
         quiz = api("PUT", f"/courses/{course}/quizzes/{found[0]['id']}", data)[0]
         for old in get_all(f"/courses/{course}/quizzes/{quiz['id']}/questions?per_page=100"):

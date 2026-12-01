@@ -30,7 +30,7 @@ def place(course, module_id, existing, position, **match_and_create):
     for item in existing:
         if item["type"] == kind and (
             (kind == "Page" and item.get("page_url") == match_and_create.get("page_url"))
-            or (kind in ("Assignment", "File", "Quiz") and item.get("content_id") == match_and_create.get("content_id"))
+            or (kind in ("Assignment", "File", "Quiz", "Discussion") and item.get("content_id") == match_and_create.get("content_id"))
             or (kind == "SubHeader" and item["title"] == match_and_create.get("title"))):
             api("PUT", f"/courses/{course}/modules/{module_id}/items/{item['id']}", {"module_item[position]": position})
             return item

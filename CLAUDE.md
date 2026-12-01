@@ -23,6 +23,7 @@ environment variable; never print it or commit it.
 - `build_modules.py <course> <content_dir>`: build new unpublished modules from Markdown folders (`data205/` layout). Overview pages use the LCCC DesignPLUS template.
 - `update_module.py <course> <content_dir>`: fill an existing module from Markdown plus `module.json` (pages, assignments, trailing items); supports `only_visible_to_overrides` assignments. Examples: `data110/module11-more-stats/`, `data110/module12-ai-fluency/`.
 - `build_course.py <course> <modules_dir> [--groups groups.json]`: build a whole course (modules, pages, assignments, Classic Quizzes from Markdown question files, weighted assignment groups), all unpublished. `--preview <modules_dir> <out_dir>` renders HTML locally without calling Canvas. Example: `data130/`.
+- `build_start_here.py <course> <content_dir>`: build a Start Here module from `start_here.json`: copies LCCC template pages from an earlier course (drops DesignPLUS instructor-note blocks, applies exact-match edits, copies referenced images into the target course's "Start Here" folder), plus new Markdown pages, an ungraded discussion, and a quiz. `--preview <content_dir> <out_dir>` renders locally. Example: `data130/start-here/` (copied from DATA 205 W100, 96042).
 - The Markdown converter supports `###` headings, paragraphs, `-` and numbered lists (numbering continues across code blocks), fenced code, pipe tables, `**bold**`, `*italic*`, inline code, links, and `![alt](url)` images on their own line. No nested lists or blockquotes.
 
 ## How the instructor likes to work
