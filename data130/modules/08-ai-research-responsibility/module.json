@@ -1,0 +1,8 @@
+{
+  "assignments": [
+    {"file": "assignment.md", "points": 20, "group": "Case Analyses", "submission_types": ["online_upload"]},
+    {"file": "research-4-final-paper.md", "points": 60, "group": "Research Paper and Presentation", "submission_types": ["online_upload"]},
+    {"file": "research-4-presentation.md", "points": 40, "group": "Research Paper and Presentation", "submission_types": ["online_upload", "online_url", "media_recording"]}
+  ],
+  "quizzes": ["final-exam.md"]
+}

@@ -13,6 +13,7 @@ environment variable; never print it or commit it.
 | DATA 110 Fa26 W101 (online section) | 96498 | Graded Case Studies in Ethics and Data Governance Scorecard |
 | DATA 205 Managing Data for Analytics, Fa26 W600 (unpublished shell) | 96045 | Six modules built from Markdown in `data205/`; Module 1 rewritten at college level as a pilot, Modules 2-6 still at the earlier level |
 | DATA 205 Fa26 W100 (live) | 96042 | Reference for the DesignPLUS module overview design |
+| DATA 130 Ethical and Legal Framework of Big Data, Common Course (unpublished shell) | 100197 | New textbook: Kirsten Martin, *Ethics of Data and Analytics: Concepts and Cases* (Routledge/Auerbach, 2022). Eight modules drafted in `data130/modules/` (case analysis per module, four-part research project, Canvas midterm and final quizzes); grade weights 25/25/25/25 in `data130/groups.json` |
 
 ## Tools
 
@@ -21,6 +22,7 @@ environment variable; never print it or commit it.
 - `canvas_assignments.py`: `list`, `show <id>`, `pull <id>` (downloads submissions to `submissions/<id>/` and extracts text from .docx and .pdf), `grade <id> grades.json` (scores only, never comments), `comment <id> comments.json`.
 - `build_modules.py <course> <content_dir>`: build new unpublished modules from Markdown folders (`data205/` layout). Overview pages use the LCCC DesignPLUS template.
 - `update_module.py <course> <content_dir>`: fill an existing module from Markdown plus `module.json` (pages, assignments, trailing items); supports `only_visible_to_overrides` assignments. Examples: `data110/module11-more-stats/`, `data110/module12-ai-fluency/`.
+- `build_course.py <course> <modules_dir> [--groups groups.json]`: build a whole course (modules, pages, assignments, Classic Quizzes from Markdown question files, weighted assignment groups), all unpublished. `--preview <modules_dir> <out_dir>` renders HTML locally without calling Canvas. Example: `data130/`.
 - The Markdown converter supports `###` headings, paragraphs, `-` and numbered lists (numbering continues across code blocks), fenced code, pipe tables, `**bold**`, `*italic*`, inline code, links, and `![alt](url)` images on their own line. No nested lists or blockquotes.
 
 ## How the instructor likes to work

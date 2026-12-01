@@ -1,0 +1,7 @@
+{
+  "assignments": [
+    {"file": "assignment.md", "points": 20, "group": "Case Analyses", "submission_types": ["online_upload"]},
+    {"file": "research-2-annotated-sources.md", "points": 20, "group": "Research Paper and Presentation", "submission_types": ["online_upload"]}
+  ],
+  "quizzes": ["midterm-exam.md"]
+}

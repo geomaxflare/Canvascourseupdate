@@ -1,0 +1,6 @@
+{
+  "assignments": [
+    {"file": "assignment.md", "points": 20, "group": "Case Analyses", "submission_types": ["online_upload"]},
+    {"file": "research-1-proposal.md", "points": 10, "group": "Research Paper and Presentation", "submission_types": ["online_upload"]}
+  ]
+}
